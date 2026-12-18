@@ -4,9 +4,21 @@
 
 # 数字炸弹小游戏
 
-## 项目状态
+**状态：** `BETA` · **最新 Release：** [v1.0.0](https://github.com/zhirai-tech/number-bomb-party-game/releases/tag/v1.0.0)
 
-`BETA` — 仓库保存源码与已打包桌面程序；源码可重新编译，未在本仓库自动发布新版安装包。
+![数字炸弹开始界面](screenshots/menu.jpg)
+
+![数字炸弹 1–100 游戏界面](screenshots/game-board.jpg)
+
+## 下载
+
+从 [GitHub Releases](https://github.com/zhirai-tech/number-bomb-party-game/releases/tag/v1.0.0) 下载 Windows 可执行文件。仓库内另保留一份打包备份：`程序/数字炸弹.exe`。
+
+## 使用
+
+1. 运行 Windows 可执行文件，选择数字炸弹或转盘。
+2. 设置数字范围和玩家人数（1–8 人），开始游戏。
+3. 支持 1–30 / 1–50 / 1–100 模式；玩家名可手动输入，也可以用屏幕 OCR 识别。
 
 ## 功能
 

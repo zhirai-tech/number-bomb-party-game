@@ -4,6 +4,22 @@
 
 A Windows desktop party game built with Tauri and Rust.
 
+**Status:** BETA · **Latest release:** [v1.0.0](https://github.com/zhirai-tech/number-bomb-party-game/releases/tag/v1.0.0)
+
+![Number Bomb start screen](screenshots/menu.jpg)
+
+![Number Bomb 1–100 board](screenshots/game-board.jpg)
+
+## Download
+
+Download the Windows executable from [GitHub Releases](https://github.com/zhirai-tech/number-bomb-party-game/releases/tag/v1.0.0). The repository also keeps a packaged backup at `程序/数字炸弹.exe`.
+
+## Usage
+
+1. Run the Windows executable and choose Number Bomb or the Wheel.
+2. Set the number range and the number of players (1–8), then start the game.
+3. The board supports the 1–30, 1–50 and 1–100 modes; player names can be entered or captured with screen OCR.
+
 ## Features
 - Number Bomb modes: 1–30, 1–50, 1–100; fixed 10-cell rows.
 - Wheel with 12/24/48/all sectors and player ownership.
