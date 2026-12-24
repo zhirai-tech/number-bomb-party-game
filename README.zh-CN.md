@@ -86,4 +86,5 @@ MIT — see [LICENSE](LICENSE).
 
 ## 更多文档
 
+- [STANDARD.md](STANDARD.md)
 - [备份说明.md](备份说明.md)
