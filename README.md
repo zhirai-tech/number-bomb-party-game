@@ -1,54 +1,89 @@
-[English](README.md) | [简体中文](README.zh-CN.md) | [Personal Website](https://zhirai.cloud)
-
 # Number Bomb Party Game
 
-A Windows desktop party game built with Tauri and Rust.
+Windows party game: number-bomb boards plus a spinning wheel, name capture and offline speech.
 
-**Status:** BETA · **Latest release:** [v1.0.0](https://github.com/zhirai-tech/number-bomb-party-game/releases/tag/v1.0.0)
+<p>
+  <a href="https://zhirai.cloud/#work/number-bomb-party-game"><img src="https://img.shields.io/badge/project-zhirai.cloud-0b7285" alt="project"></a>
+  <a href="https://github.com/zhirai-tech/number-bomb-party-game/releases"><img src="https://img.shields.io/badge/version-v1.0.0-2f9e44" alt="version"></a>
+  <img src="https://img.shields.io/badge/license-MIT-868e96" alt="license">
+  <img src="https://img.shields.io/badge/access-free-1971c2" alt="access">
+</p>
 
-![Number Bomb start screen](screenshots/menu.jpg)
+> Project page: https://zhirai.cloud/#work/number-bomb-party-game · [Releases](https://github.com/zhirai-tech/number-bomb-party-game/releases) · [中文文档](README.zh-CN.md)
 
-![Number Bomb 1–100 board](screenshots/game-board.jpg)
+A Windows desktop game for live parties, with number-bomb and spinning-wheel modes in one program.
 
-## Download
+Player names can be typed or captured from the screen with OCR; announcements use the built-in offline speech engine.
 
-Download the Windows executable from [GitHub Releases](https://github.com/zhirai-tech/number-bomb-party-game/releases/tag/v1.0.0). The repository also keeps a packaged backup at `程序/数字炸弹.exe`.
+![Number Bomb Party Game](screenshots/game-board.jpg)
+
+## Features
+
+- Number bomb: 1–30 / 1–50 / 1–100, ten cells per row
+- Wheel: 12 / 24 / 48 / all sectors, every sector owned by a player
+- 1–8 players, rename any time
+- Screen OCR name capture (Windows.Media.Ocr)
+- Offline speech with multiple voices and adjustable rate
+
+## Requirements
+
+| Item | Requirement |
+| --- | --- |
+| Platforms | Windows x64 |
+| Stack | Tauri / Rust |
+| System | Windows desktop (no web build) |
+| Runtime | Run the exe directly, nothing to install |
+| Building | Rust toolchain (cargo) |
+
+## Install
+
+1. **Download the exe** — Take the Windows binary from the v1.0.0 release; the repository also keeps 程序/数字炸弹.exe.
+
+2. **Start a round** — Pick number bomb or wheel, set the range and player count (1–8), then start.
+
+3. **Build it yourself**
+
+   ```bash
+   cd 源码/src-tauri
+   cargo build --release
+   ```
 
 ## Usage
 
-1. Run the Windows executable and choose Number Bomb or the Wheel.
-2. Set the number range and the number of players (1–8), then start the game.
-3. The board supports the 1–30, 1–50 and 1–100 modes; player names can be entered or captured with screen OCR.
+- Skip the build: grab the [release package](https://github.com/zhirai-tech/number-bomb-party-game/releases/download/v1.0.0/number-bomb-windows.exe)
+- Runs on: Windows x64
 
-## Features
-- Number Bomb modes: 1–30, 1–50, 1–100; fixed 10-cell rows.
-- Wheel with 12/24/48/all sectors and player ownership.
-- 1–8 players with editable names.
-- Screen OCR for player names using Windows.Media.Ocr.
-- Offline WinRT speech with multiple voices and adjustable rate.
-- Packaged Windows program included in the repository backup.
+## FAQ
 
-## Build
-```powershell
-cd 源码/src-tauri
-cargo build --release
-```
+**Q: Can I play in a browser or on a phone?**
 
-## Platform
-Windows desktop only. No web version.
+No, it is a Windows desktop build only.
+
+**Q: Does speech need a network?**
+
+No, it uses the offline WinRT speech engine.
+
+## Changelog
+
+| Version | Date |
+| --- | --- |
+| `v1.0.0` | 2026-12-11 |
+| `v0.9.0` | 2026-11-20 |
+
+Full history and assets: [Releases](https://github.com/zhirai-tech/number-bomb-party-game/releases).
+
+## Known issues
+
+- Windows desktop only — there is no web or mobile build.
 
 ## License
-MIT License. Retain LICENSE and NOTICE when redistributing. Third-party components remain under their own licenses.
 
----
+MIT — see [LICENSE](LICENSE).
 
 ## Author & Contact
 
-**ZHIRAI · 智睿科技 · 独立开发者**
+ZHIRAI Studio · <https://zhirai.cloud> · [All works](https://zhirai.cloud/#works)
 
-- Personal website: [zhirai.cloud](https://zhirai.cloud)
-- GitHub: [github.com/zhirai-tech](https://github.com/zhirai-tech)
-- Technical support: [xtang3125@gmail.com](mailto:xtang3125@gmail.com)
-- Business / cooperation: [zhirai@zhirai.cloud](mailto:zhirai@zhirai.cloud)
-- Slogan: *Build Ideas Into Reality / 把想法变成现实*
-- Copyright: © 2026 ZHIRAI. All Rights Reserved.
+## More documentation
+
+- [备份说明.md](备份说明.md)
