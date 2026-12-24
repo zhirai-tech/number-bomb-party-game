@@ -86,4 +86,5 @@ ZHIRAI Studio · <https://zhirai.cloud> · [All works](https://zhirai.cloud/#wor
 
 ## More documentation
 
+- [STANDARD.md](STANDARD.md)
 - [备份说明.md](备份说明.md)
