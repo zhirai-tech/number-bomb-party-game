@@ -12,6 +12,7 @@
   },
   "version": "1.0.0",
   "status": "maintained",
+  "access": "free",
   "license": "MIT",
   "tagline": {
     "zh": "Windows 聚会小游戏：数字炸弹加转盘，能抓名单、能离线播报。",
@@ -125,6 +126,9 @@
       }
     ]
   },
+  "knownIssues": [
+    "只有 Windows 桌面版，没有网页或手机版"
+  ],
   "updates": [
     {
       "date": "2026-12-11",
@@ -145,6 +149,13 @@
       ]
     }
   ],
+  "platforms": [
+    "Windows x64"
+  ],
+  "stack": [
+    "Tauri",
+    "Rust"
+  ],
   "media": {
     "cover": "screenshots/menu.jpg",
     "screenshots": []
@@ -152,7 +163,8 @@
   "links": {
     "repo": "https://github.com/zhirai-tech/number-bomb-party-game",
     "site": "https://zhirai.cloud/#work/number-bomb-party-game",
-    "releases": "https://github.com/zhirai-tech/number-bomb-party-game/releases"
+    "releases": "https://github.com/zhirai-tech/number-bomb-party-game/releases",
+    "download": "https://github.com/zhirai-tech/number-bomb-party-game/releases/download/v1.0.0/number-bomb-windows.exe"
   },
   "updatedAt": "2026-12-11"
 }
