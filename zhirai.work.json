@@ -158,7 +158,10 @@
   ],
   "media": {
     "cover": "screenshots/game-board.jpg",
-    "screenshots": []
+    "screenshots": [
+      "screenshots/game-board.jpg",
+      "screenshots/menu.jpg"
+    ]
   },
   "links": {
     "repo": "https://github.com/zhirai-tech/number-bomb-party-game",
