@@ -1,0 +1,158 @@
+{
+  "schema": "zhirai.work/1",
+  "slug": "number-bomb-party-game",
+  "order": 6,
+  "name": {
+    "zh": "数字炸弹小游戏",
+    "en": "Number Bomb Party Game"
+  },
+  "category": {
+    "zh": "游戏",
+    "en": "Game"
+  },
+  "version": "1.0.0",
+  "status": "maintained",
+  "license": "MIT",
+  "tagline": {
+    "zh": "Windows 聚会小游戏：数字炸弹加转盘，能抓名单、能离线播报。",
+    "en": "Windows party game: number-bomb boards plus a spinning wheel, name capture and offline speech."
+  },
+  "intro": {
+    "zh": [
+      "给聚会现场用的 Windows 桌面小游戏，一个程序里放了数字炸弹和转盘两种玩法。",
+      "玩家名单可以直接打字，也可以用屏幕 OCR 从画面里抓；播报用系统自带的离线语音，不联网。"
+    ],
+    "en": [
+      "A Windows desktop game for live parties, with number-bomb and spinning-wheel modes in one program.",
+      "Player names can be typed or captured from the screen with OCR; announcements use the built-in offline speech engine."
+    ]
+  },
+  "features": {
+    "zh": [
+      "数字炸弹：1–30 / 1–50 / 1–100，固定十格一行",
+      "转盘：12 / 24 / 48 / 全部分区，扇区归玩家所有",
+      "1–8 人，名字随时可改",
+      "屏幕 OCR 抓名单（Windows.Media.Ocr）",
+      "离线语音播报，多音色、可调语速"
+    ],
+    "en": [
+      "Number bomb: 1–30 / 1–50 / 1–100, ten cells per row",
+      "Wheel: 12 / 24 / 48 / all sectors, every sector owned by a player",
+      "1–8 players, rename any time",
+      "Screen OCR name capture (Windows.Media.Ocr)",
+      "Offline speech with multiple voices and adjustable rate"
+    ]
+  },
+  "requirements": {
+    "zh": [
+      [
+        "系统",
+        "Windows 桌面（没有网页版）"
+      ],
+      [
+        "运行",
+        "直接跑 exe，不用装运行环境"
+      ],
+      [
+        "自己编译",
+        "需要 Rust 工具链（cargo）"
+      ]
+    ],
+    "en": [
+      [
+        "System",
+        "Windows desktop (no web build)"
+      ],
+      [
+        "Runtime",
+        "Run the exe directly, nothing to install"
+      ],
+      [
+        "Building",
+        "Rust toolchain (cargo)"
+      ]
+    ]
+  },
+  "install": {
+    "zh": [
+      {
+        "t": "下载 exe",
+        "d": "从 Releases 的 v1.0.0 拿 Windows 可执行文件；仓库里也留了一份 程序/数字炸弹.exe。"
+      },
+      {
+        "t": "开一局",
+        "d": "运行后选数字炸弹或转盘，设号码范围和人数（1–8），开始。"
+      },
+      {
+        "t": "自己编译",
+        "cmd": "cd 源码/src-tauri\ncargo build --release"
+      }
+    ],
+    "en": [
+      {
+        "t": "Download the exe",
+        "d": "Take the Windows binary from the v1.0.0 release; the repository also keeps 程序/数字炸弹.exe."
+      },
+      {
+        "t": "Start a round",
+        "d": "Pick number bomb or wheel, set the range and player count (1–8), then start."
+      },
+      {
+        "t": "Build it yourself",
+        "cmd": "cd 源码/src-tauri\ncargo build --release"
+      }
+    ]
+  },
+  "faq": {
+    "zh": [
+      {
+        "q": "能在网页或手机上玩吗？",
+        "a": "不行，只做了 Windows 桌面版。"
+      },
+      {
+        "q": "语音播报要联网吗？",
+        "a": "不用，用的是 WinRT 自带离线语音。"
+      }
+    ],
+    "en": [
+      {
+        "q": "Can I play in a browser or on a phone?",
+        "a": "No, it is a Windows desktop build only."
+      },
+      {
+        "q": "Does speech need a network?",
+        "a": "No, it uses the offline WinRT speech engine."
+      }
+    ]
+  },
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "version": "v1.0.0",
+      "title": "正式版：转盘加 OCR 抓名单",
+      "items": [
+        "屏幕 OCR 直接读参会名单",
+        "离线语音播报，多音色可调语速"
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "version": "v0.9.0",
+      "title": "语音播报换成 WinRT 离线语音",
+      "items": [
+        "不联网也能报号",
+        "修了数字读法不自然的问题"
+      ]
+    }
+  ],
+  "media": {
+    "cover": "screenshots/menu.jpg",
+    "screenshots": []
+  },
+  "links": {
+    "repo": "https://github.com/zhirai-tech/number-bomb-party-game",
+    "site": "https://zhirai.cloud/#work/number-bomb-party-game",
+    "releases": "https://github.com/zhirai-tech/number-bomb-party-game/releases"
+  },
+  "updatedAt": "2026-12-11"
+}
